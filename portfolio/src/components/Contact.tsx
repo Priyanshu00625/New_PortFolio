@@ -54,7 +54,7 @@ const Contact = () => {
 
   const onSubmit = async (data: ContactFormData) => {
     try {
-          const response = await fetch("http://localhost:2000/add_client" , {
+          const response = await fetch("https://new-portfolio-bewf.onrender.com/add_client" , {
       method:"POST",
        headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
